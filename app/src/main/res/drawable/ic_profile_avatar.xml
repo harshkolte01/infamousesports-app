@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M60,60m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0"/>
+
+    <!-- Profile icon -->
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M60,25C69.39,25 77,32.61 77,42S69.39,59 60,59S43,51.39 43,42S50.61,25 60,25ZM60,67C75.46,67 95,74.77 95,82V95H25V82C25,74.77 44.54,67 60,67Z"/>
+</vector>
+

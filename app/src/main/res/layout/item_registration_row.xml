@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/edit_text_background"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Serial Number -->
+    <TextView
+        android:id="@+id/sr_no_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center" />
+
+    <!-- Team/User Name -->
+    <TextView
+        android:id="@+id/team_user_name_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="Team Name"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+    <!-- Editable Slot Number -->
+    <EditText
+        android:id="@+id/slot_no_input"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif-medium"
+        android:background="@drawable/edit_text_disabled"
+        android:gravity="center"
+        android:inputType="number"
+        android:padding="8dp"
+        android:layout_marginHorizontal="4dp"
+        android:minHeight="44dp" />
+
+    <!-- Editable Group Number -->
+    <EditText
+        android:id="@+id/group_no_input"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif-medium"
+        android:background="@drawable/edit_text_disabled"
+        android:gravity="center"
+        android:inputType="number"
+        android:padding="8dp"
+        android:layout_marginHorizontal="4dp"
+        android:minHeight="44dp" />
+
+    <!-- Editable Round Number -->
+    <EditText
+        android:id="@+id/round_no_input"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif-medium"
+        android:background="@drawable/edit_text_disabled"
+        android:gravity="center"
+        android:inputType="number"
+        android:padding="8dp"
+        android:layout_marginHorizontal="4dp"
+        android:minHeight="44dp" />
+
+    <!-- Edit Toggle Button -->
+    <Button
+        android:id="@+id/edit_toggle_button"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:text="Edit"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/secondary"
+        android:textColor="@color/text_primary"
+        android:layout_marginHorizontal="4dp" />
+
+</LinearLayout>

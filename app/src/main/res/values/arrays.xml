@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="game_options">
+        <item>BGMI</item>
+        <item>FREE FIRE</item>
+        <item>VALORANT</item>
+    </string-array>
+
+    <string-array name="game_type_options">
+        <item>Solo</item>
+        <item>Squad</item>
+    </string-array>
+</resources>
